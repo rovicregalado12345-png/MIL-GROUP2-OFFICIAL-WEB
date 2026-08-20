@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+<rect width="900" height="700" fill="#d8d3c8"/>
+<rect x="45" y="45" width="810" height="610" fill="#f5f3ed" stroke="#111" stroke-width="4"/>
+<text x="450" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#111">MEMBER 5</text>
+<text x="450" y="375" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#444">Replace with member photo</text>
+</svg>

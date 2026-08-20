@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Our Group - Media and Information Literacy Performance Task">
+<title>OurGroup. | Media in Motion</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#e9e6df;color:#111;line-height:1.6}
+nav{height:75px;background:#f7f6f2;display:flex;align-items:center;justify-content:space-between;padding:0 5%;position:sticky;top:0;z-index:1000;border-bottom:1px solid #ccc}
+.logo{font-family:Georgia,serif;font-size:28px;font-weight:bold}
+.nav-links{display:flex;gap:24px;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;color:#111;font-weight:500}
+.nav-links a:hover{opacity:.55}
+.nav-button{background:#111;color:#fff!important;padding:12px 18px}
+.hero{min-height:650px;padding:80px 7%;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero-content{width:55%;z-index:3}
+.small-title{font-size:14px;letter-spacing:3px;margin-bottom:15px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(60px,9vw,125px);line-height:.9;margin-bottom:30px}
+.hero p{font-size:19px;max-width:600px;margin-bottom:30px}
+.hero-button{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:16px 28px;font-weight:bold}
+.hero-button:hover{transform:translateY(-3px)}
+.collage{position:absolute;right:4%;top:80px;width:45%;height:500px}
+.paper{position:absolute;background:#f5f3ed;padding:15px;box-shadow:0 12px 30px rgba(0,0,0,.15)}
+.photo-one{width:270px;height:340px;right:30%;top:30px;transform:rotate(-5deg)}
+.photo-two{width:330px;height:250px;right:0;bottom:20px;transform:rotate(5deg)}
+.paper img{width:100%;height:100%;object-fit:cover}
+.quote{background:#ddd8cc;padding:25px;width:260px;position:absolute;right:10%;top:0;transform:rotate(3deg);font-family:Georgia,serif;font-size:20px;z-index:5}
+section{padding:90px 7%}
+.section-title{font-family:Georgia,serif;font-size:60px;margin-bottom:15px}
+.section-description{max-width:700px;margin-bottom:45px;font-size:18px}
+.about{background:#f7f6f2}
+.about-grid,.member-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.about-card{background:#e5e1d8;padding:30px;min-height:200px;transition:.3s}
+.about-card:hover{transform:translateY(-8px)}
+.about-card h3{font-family:Georgia,serif;font-size:27px;margin-bottom:12px}
+.members{background:#e9e6df}
+.member{background:#f7f6f2;padding:15px;box-shadow:0 8px 20px rgba(0,0,0,.08);transition:.4s}
+.member:hover{transform:rotate(-1deg) translateY(-8px)}
+.member img{width:100%;height:280px;object-fit:cover;filter:grayscale(100%)}
+.member-info{padding:20px 10px}
+.member-info h3{font-family:Georgia,serif;font-size:28px}
+.role{text-transform:uppercase;font-size:12px;letter-spacing:2px;margin-bottom:10px}
+.activities{background:#111;color:#fff}
+.activities .section-description{color:#ddd}
+.activity-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+.activity-card{background:#f0eee8;color:#111;padding:35px;min-height:320px;transition:.4s}
+.activity-card:hover{transform:translateY(-10px)}
+.activity-number{font-size:50px;font-family:Georgia,serif}
+.activity-card h3{font-family:Georgia,serif;font-size:35px;margin:15px 0}
+audio{width:100%;margin-top:20px}
+.animation-box{height:150px;background:#d5d1c7;margin-top:20px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.moving-circle{width:60px;height:60px;background:#111;border-radius:50%;animation:moveCircle 3s infinite alternate ease-in-out}
+@keyframes moveCircle{0%{transform:translateX(-180px) rotate(0deg)}100%{transform:translateX(180px) rotate(360deg)}}
+.animation-link{display:inline-block;margin-top:20px;background:#111;color:#fff;text-decoration:none;padding:12px 20px}
+.evaluation{background:#f7f6f2}
+.evaluation-card{background:#e5e1d8;margin-bottom:25px;padding:30px;border-left:6px solid #111}
+.evaluation-card h3{font-family:Georgia,serif;font-size:30px;margin-bottom:20px}
+.evaluation-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.evaluation-box{background:#f7f6f2;padding:20px}
+.evaluation-box h4{font-size:18px;margin-bottom:10px}
+.rating{font-size:22px;letter-spacing:5px;margin-top:10px}
+footer{background:#111;color:#fff;padding:50px 7%;text-align:center}
+footer h2{font-family:Georgia,serif;font-size:40px;margin-bottom:10px}
+.reveal{opacity:0;transform:translateY(40px);transition:.8s}
+.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:900px){
+nav{height:auto;padding:20px;flex-direction:column;gap:15px}
+.nav-links{gap:12px;flex-wrap:wrap;justify-content:center}
+.hero{padding:60px 7%}.hero-content{width:100%}.hero h1{font-size:65px}
+.collage{opacity:.22;width:100%;right:0}
+.about-grid,.member-grid,.activity-grid{grid-template-columns:1fr}
+.evaluation-grid{grid-template-columns:1fr}.section-title{font-size:45px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">OurGroup.</div>
+<ul class="nav-links">
+<li><a href="#home">HOME</a></li>
+<li><a href="#about">ABOUT</a></li>
+<li><a href="#members">MEMBERS</a></li>
+<li><a href="#activities">ACTIVITIES</a></li>
+<li><a href="#evaluation">EVALUATION</a></li>
+<li><a class="nav-button" href="#contact">CONTACT</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="small-title">WELCOME TO OUR GROUP</div>
+<h1>Media<br>in Motion.</h1>
+<p>A creative space where our group explores media, information, technology, creativity, and digital communication.</p>
+<a href="#members" class="hero-button">MEET OUR GROUP →</a>
+</div>
+<div class="collage">
+<div class="quote">“Ideas become powerful when creativity meets technology.”</div>
+<div class="paper photo-one"><img src="images/group.svg" alt="Group placeholder"></div>
+<div class="paper photo-two"><img src="images/activity.svg" alt="Activity placeholder"></div>
+</div>
+</section>
+
+<section class="about reveal" id="about">
+<div class="small-title">01 — ABOUT US</div>
+<h2 class="section-title">Who We Are</h2>
+<p class="section-description">We are a group of students who work together to create meaningful digital content. Through this project, we demonstrate creativity, teamwork, media literacy, and technological skills.</p>
+<div class="about-grid">
+<div class="about-card"><h3>Our Mission</h3><p>To create informative and creative digital content while developing our skills in media and technology.</p></div>
+<div class="about-card"><h3>Our Vision</h3><p>To become responsible and creative digital creators who use technology positively.</p></div>
+<div class="about-card"><h3>Our Goal</h3><p>To complete our performance task through teamwork, creativity, and effective use of technology.</p></div>
+</div>
+</section>
+
+<section class="members reveal" id="members">
+<div class="small-title">02 — THE TEAM</div>
+<h2 class="section-title">Meet Our Members</h2>
+<p class="section-description">Every member contributes different skills and ideas that help make our project successful.</p>
+<div class="member-grid">
+
+<div class="member"><img src="images/member1.svg" alt="Member 1"><div class="member-info"><div class="role">GROUP LEADER</div><h3>Member Name 1</h3><p>Coordinates the group, organizes tasks, and helps ensure the project is completed.</p></div></div>
+<div class="member"><img src="images/member2.svg" alt="Member 2"><div class="member-info"><div class="role">DESIGNER</div><h3>Member Name 2</h3><p>Handles the visual design, layout, colors, and overall appearance of the website.</p></div></div>
+<div class="member"><img src="images/member3.svg" alt="Member 3"><div class="member-info"><div class="role">CONTENT CREATOR</div><h3>Member Name 3</h3><p>Creates and organizes the information and written content presented on the website.</p></div></div>
+<div class="member"><img src="images/member4.svg" alt="Member 4"><div class="member-info"><div class="role">MULTIMEDIA</div><h3>Member Name 4</h3><p>Handles multimedia activities, including audio, images, and other digital materials.</p></div></div>
+<div class="member"><img src="images/member5.svg" alt="Member 5"><div class="member-info"><div class="role">TECHNOLOGY</div><h3>Member Name 5</h3><p>Handles coding, website functions, troubleshooting, and technical development.</p></div></div>
+<div class="member"><img src="images/member6.svg" alt="Member 6"><div class="member-info"><div class="role">RESEARCHER</div><h3>Member Name 6</h3><p>Gathers information, checks sources, and supports the group's content.</p></div></div>
+
+</div>
+</section>
+
+<section class="activities reveal" id="activities">
+<div class="small-title">03 — OUR ACTIVITIES</div>
+<h2 class="section-title">Media Activities</h2>
+<p class="section-description">Explore the multimedia and animation activities created by our group.</p>
+<div class="activity-grid">
+
+<div class="activity-card">
+<div class="activity-number">01</div>
+<h3>Audio Activity</h3>
+<p>Listen to our audio activity. Replace the included placeholder with your group's narration, podcast, interview, or other audio output.</p>
+<audio controls><source src="audio/activity.wav" type="audio/wav">Your browser does not support audio.</audio>
+</div>
+
+<div class="activity-card">
+<div class="activity-number">02</div>
+<h3>Animation Activity</h3>
+<p>This built-in CSS animation demonstrates movement. If your group made an animation in Canva, CapCut, PowerPoint, or another app, replace the link below with your actual output.</p>
+<div class="animation-box"><div class="moving-circle"></div></div>
+<a href="https://www.youtube.com/" target="_blank" class="animation-link">VIEW OUR ANIMATION →</a>
+</div>
+
+</div>
+</section>
+
+<section class="evaluation reveal" id="evaluation">
+<div class="small-title">04 — GROUP EVALUATION</div>
+<h2 class="section-title">Our Evaluation</h2>
+<p class="section-description">Each member evaluates the project based on content and technology.</p>
+
+<div class="evaluation-card"><h3>Member Name 1</h3><div class="evaluation-grid">
+<div class="evaluation-box"><h4>CONTENT</h4><p>Our content is informative, organized, relevant, and appropriate for our intended audience.</p><div class="rating">★★★★★</div></div>
+<div class="evaluation-box"><h4>TECHNOLOGY</h4><p>The website effectively uses HTML, CSS, animation, multimedia, and responsive design.</p><div class="rating">★★★★★</div></div>
+</div></div>
+
+<div class="evaluation-card"><h3>Member Name 2</h3><div class="evaluation-grid">
+<div class="evaluation-box"><h4>CONTENT</h4><p>Our content clearly communicates our group's purpose and activities.</p><div class="rating">★★★★★</div></div>
+<div class="evaluation-box"><h4>TECHNOLOGY</h4><p>The website uses technology effectively to make the presentation interactive and engaging.</p><div class="rating">★★★★★</div></div>
+</div></div>
+
+<div class="evaluation-card"><h3>Member Name 3</h3><div class="evaluation-grid">
+<div class="evaluation-box"><h4>CONTENT</h4><p>Our content is clear, organized, creative, and connected to the objectives of the performance task.</p><div class="rating">★★★★★</div></div>
+<div class="evaluation-box"><h4>TECHNOLOGY</h4><p>Our group successfully applied web technologies to create an interactive and visually appealing website.</p><div class="rating">★★★★★</div></div>
+</div></div>
+
+<div class="evaluation-card"><h3>Member Name 4</h3><div class="evaluation-grid">
+<div class="evaluation-box"><h4>CONTENT</h4><p>Add this member's evaluation of the website content here.</p><div class="rating">★★★★★</div></div>
+<div class="evaluation-box"><h4>TECHNOLOGY</h4><p>Add this member's evaluation of the technology used here.</p><div class="rating">★★★★★</div></div>
+</div></div>
+
+<div class="evaluation-card"><h3>Member Name 5</h3><div class="evaluation-grid">
+<div class="evaluation-box"><h4>CONTENT</h4><p>Add this member's evaluation of the website content here.</p><div class="rating">★★★★★</div></div>
+<div class="evaluation-box"><h4>TECHNOLOGY</h4><p>Add this member's evaluation of the technology used here.</p><div class="rating">★★★★★</div></div>
+</div></div>
+
+<div class="evaluation-card"><h3>Member Name 6</h3><div class="evaluation-grid">
+<div class="evaluation-box"><h4>CONTENT</h4><p>Add this member's evaluation of the website content here.</p><div class="rating">★★★★★</div></div>
+<div class="evaluation-box"><h4>TECHNOLOGY</h4><p>Add this member's evaluation of the technology used here.</p><div class="rating">★★★★★</div></div>
+</div></div>
+</section>
+
+<section id="contact" class="reveal">
+<div class="small-title">05 — CONTACT</div>
+<h2 class="section-title">Get in Touch</h2>
+<p class="section-description">Thank you for visiting our website and exploring our group's work.</p>
+<p><strong>Group:</strong> Your Group Name<br><strong>School:</strong> Your School Name<br><strong>Section:</strong> Your Section<br><strong>Subject:</strong> Media and Information Literacy</p>
+</section>
+
+<footer>
+<h2>OurGroup.</h2>
+<p>Creating ideas. Sharing stories. Using technology.</p><br>
+<p>© 2026 Our Group — Performance Task</p>
+</footer>
+
+<script>
+const reveals=document.querySelectorAll(".reveal");
+function revealOnScroll(){
+  reveals.forEach(el=>{
+    if(el.getBoundingClientRect().top < window.innerHeight-100) el.classList.add("show");
+  });
+}
+window.addEventListener("scroll",revealOnScroll);
+revealOnScroll();
+</script>
+</body>
+</html>
